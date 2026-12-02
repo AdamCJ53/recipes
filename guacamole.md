@@ -4,4 +4,5 @@
 * Lemon
 * Salt
 ## Instructions
-* peel avocado
+<<<<<<< HEAD
+* peel avocado lol
